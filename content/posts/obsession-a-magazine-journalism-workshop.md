@@ -3,11 +3,9 @@ title: "I'm teaching a free magazine journalism workshop. It's called Obsession.
 date: 2026-12-10
 published: true
 ---
-*5 weeks. 10 online sessions. 10 participants. Free. (Loads of fun!)*
+*5 weeks. 10 online sessions. 10 participants. Loads of fun!*
 
-January 23 - February 24, 2027
-
-This workshop is for reporters who practise magazine journalism or aspire to practise it.
+This workshop is for reporters who practise magazine journalism or aspire to practise it. It will run from January 23 to February 24, 2027. 
 
 It's called *Obsession* because I believe good magazine journalism begins with someone being ridiculously obsessed with something—a person, a question, an idea, an event, anything. So obsessed you can't help but try to understand it.
 
@@ -15,7 +13,11 @@ And then comes one of the greatest joys of this work: making someone care about 
 
 The translation of those confused, late-night wanderings into clear, readable narratives is a matter of craft. Which I will obsess over in this workshop.
 
-I am a reporter, writer, and editor, and a big (really big) believer in the potential of Indian journalists to tell deeply *reported* narratives. The roadblock is not talent. It's a lack of opportunity and mentorship. I am hosting this workshop to share what I have learnt with my fellow journalists. It would give me great joy if those who participate in these sessions learn a few things that help them write a better story.
+---
+
+I am a reporter, writer, and editor, and a big (really big) believer in the potential of Indian journalists to tell deeply *reported* narratives. 
+
+The roadblock is not talent. It's a lack of opportunity and mentorship. I am hosting this workshop to share what I have learnt with my fellow journalists. It would give me great joy if those who participate in these sessions learn a few things that help them write a better story.
 
 The course is not for you if you haven't done any reporting—pestering people with questions about something you don't understand, spending days and weeks digging into numbers or documents to find answers to puzzling questions, or showing up somewhere to help your readers experience a world they couldn't experience themselves.
 
@@ -57,7 +59,9 @@ Send me photos of your notebook, whatever you captured. Raw. Just want to see wh
 
 Please work through the questions rigorously. I am not looking to fill 10 seats. I am looking for high-agency journalists who really want to learn and are serious about doing this work. I am happy doing it with just 2 people. (10 is the maximum number of people I can give enough attention to.)
 
-Send your responses—along with the basics: name, age, city—to me ([samarth@theplankmag.com](mailto:samarth@theplankmag.com)) by **January 2**, with the subject line "Obsession application: [Your Name]". If your notebook photos are too large to attach, a Google Drive link works fine. I will inform the selected candidates by January 8. And then we start the course on January 23.
+Send your responses—along with the basics: name, age, city—to me ([samarth@theplankmag.com](mailto:samarth@theplankmag.com)) by January 2, with the subject line "Obsession application: [Your Name]". 
+
+I will inform the selected candidates by January 8. And then we start the course on January 23.
 
 ---
 
