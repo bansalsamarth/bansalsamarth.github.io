@@ -29,7 +29,7 @@ It's also not for you if you're curious about magazine journalism but don't part
 
 The workshop consists of ten live online sessions over five weeks, from January 23 to February 24, 2027.
 
-We will meet Wednesdays (6:30-8:30 pm) and Saturdays (10 am-12 noon).
+We will meet Wednesdays (6:30-8:30 pm) and Saturdays (10 am-12 noon). This schedule is tentative, with the possibility of a minor change or two. I will confirm exact session dates before the workshop begins. 
 
 Participants are expected to attend all ten sessions and spend time between sessions reading great magazine stories—classic and contemporary—as well as essays on craft. (I will share a list and schedule.)
 
