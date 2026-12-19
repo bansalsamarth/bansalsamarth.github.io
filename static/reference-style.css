@@ -152,32 +152,35 @@ nav a:hover {
     margin-top: 1.5rem;
 }
 
-.embeddable-buttondown-form {
+.newsletter-form {
     display: flex;
     gap: 0.5rem;
 }
 
-.embeddable-buttondown-form input[type="email"] {
+.newsletter-input {
     flex: 1;
+    min-width: 0;
     padding: 0.7rem 1rem;
     border: 1px solid var(--border-light);
     border-radius: 4px;
+    font-family: inherit;
     font-size: 0.95rem;
 }
 
-.embeddable-buttondown-form input[type="submit"] {
+.newsletter-button {
     background-color: var(--link-color);
     color: white;
     border: none;
     padding: 0.7rem 1.2rem;
     border-radius: 4px;
+    font-family: inherit;
     font-size: 0.95rem;
     font-weight: 500;
     cursor: pointer;
     transition: background-color 0.2s ease;
 }
 
-.embeddable-buttondown-form input[type="submit"]:hover {
+.newsletter-button:hover {
     background-color: rgb(77, 20, 180);
 }
 
@@ -451,7 +454,7 @@ article .post-title {
         flex: 0 0 4.5rem;
     }
 
-    .embeddable-buttondown-form {
+    .newsletter-form {
         flex-direction: column;
     }
 }

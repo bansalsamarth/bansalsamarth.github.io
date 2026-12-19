@@ -23,22 +23,10 @@
             <hr>
 
                 <div class="email-signup-container">
-                    <p>For updates on my work, sign up for my newsletter:</p>
-                    <form 
-                        action="https://buttondown.com/api/emails/embed-subscribe/samarth" 
-                        method="post" 
-                        target="popupwindow" 
-                        onsubmit="window.open('https://buttondown.com/samarth', 'popupwindow')" 
-                        class="embeddable-buttondown-form"
-                    >
-                        <input 
-                            type="email" 
-                            name="email" 
-                            id="bd-email" 
-                            placeholder="Your email address" 
-                            required
-                        >
-                        <input type="submit" value="Subscribe">
+                    <p>For updates on my work, subscribe to Arcless, my newsletter.</p>
+                    <form class="newsletter-form" action="https://samarthbansal.substack.com/subscribe" method="get" target="_blank" rel="noopener">
+                        <input class="newsletter-input" type="email" name="email" placeholder="Your email address" aria-label="Email address" autocomplete="email" required>
+                        <button class="newsletter-button" type="submit">Subscribe</button>
                     </form>
                 </div>
 

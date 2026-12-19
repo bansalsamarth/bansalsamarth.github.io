@@ -702,30 +702,10 @@
     <hr>
 
     <div class="email-signup-container" style="margin: 2rem 0;">
-        <p>For updates on my work, sign up for my newsletter:</p>
-        <form 
-            action="https://buttondown.com/api/emails/embed-subscribe/samarth" 
-            method="post" 
-            target="popupwindow" 
-            onsubmit="window.open('https://buttondown.com/samarth', 'popupwindow')" 
-            class="embeddable-buttondown-form"
-            style="display: flex; gap: 0.5rem;"
-        >
-            <input 
-                type="email" 
-                name="email" 
-                id="bd-email" 
-                placeholder="Your email address" 
-                required
-                style="flex: 1; padding: 0.7rem 1rem; border: 1px solid var(--border-light); border-radius: 4px; font-size: 0.95rem; background-color: var(--bg-primary); color: var(--text-primary);"
-            >
-            <input 
-                type="submit" 
-                value="Subscribe"
-                style="background-color: var(--link-color); color: white; border: none; padding: 0.7rem 1.2rem; border-radius: 4px; font-size: 0.95rem; font-weight: 500; cursor: pointer; transition: background-color 0.2s ease;"
-                onmouseover="this.style.backgroundColor='rgb(77, 20, 180)'"
-                onmouseout="this.style.backgroundColor='var(--link-color)'"
-            >
+        <p>For updates on my work, subscribe to Arcless, my newsletter.</p>
+        <form class="newsletter-form" action="https://samarthbansal.substack.com/subscribe" method="get" target="_blank" rel="noopener">
+            <input class="newsletter-input" type="email" name="email" placeholder="Your email address" aria-label="Email address" autocomplete="email" required>
+            <button class="newsletter-button" type="submit">Subscribe</button>
         </form>
     </div>
 
@@ -748,13 +728,57 @@
 </div>
 
 <style>
-    .embeddable-buttondown-form input[type="submit"]:hover {
-        background-color: rgb(77, 20, 180) !important;
+    .newsletter-form {
+        display: flex;
+        gap: 0.5rem;
     }
-    
+
+    .newsletter-input {
+        flex: 1;
+        min-width: 0;
+        padding: 0.7rem 1rem;
+        border: 1px solid var(--border-light);
+        border-radius: 4px;
+        font-family: inherit;
+        font-size: 0.95rem;
+        background-color: var(--bg-primary);
+        color: var(--text-primary);
+    }
+
+    .newsletter-input::placeholder {
+        color: var(--text-secondary);
+    }
+
+    .newsletter-input:focus-visible {
+        outline: 2px solid var(--link-color);
+        outline-offset: 1px;
+    }
+
+    .newsletter-button {
+        background-color: var(--link-color);
+        color: var(--bg-primary);
+        border: none;
+        padding: 0.7rem 1.2rem;
+        border-radius: 4px;
+        font-family: inherit;
+        font-size: 0.95rem;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background-color 0.2s ease;
+    }
+
+    .newsletter-button:hover {
+        background-color: var(--link-hover);
+    }
+
+    .newsletter-button:focus-visible {
+        outline: 2px solid var(--link-color);
+        outline-offset: 2px;
+    }
+
     @media (max-width: 768px) {
-        .embeddable-buttondown-form {
-            flex-direction: column !important;
+        .newsletter-form {
+            flex-direction: column;
         }
     }
 </style>
